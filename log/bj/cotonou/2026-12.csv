@@ -27,3 +27,17 @@ checked_at,station,state,stream,errors
 2026-12-01T16:27:45+00:00,radio-benin-alafia,no-stream,,
 2026-12-01T16:27:45+00:00,golfe-fm,no-stream,,
 2026-12-01T16:27:45+00:00,bip-radio,no-stream,,
+2026-12-02T14:02:55+00:00,radio-sogema,down,,TimeoutError: The read operation timed out
+2026-12-02T14:02:55+00:00,ocean-fm,no-stream,,
+2026-12-02T14:02:55+00:00,kiff-fm,ok,https://listen.radioking.com/radio/613798/stream/675604,
+2026-12-02T14:02:55+00:00,radio-benin,ok,https://listen.radioking.com/radio/47608/stream/84430,
+2026-12-02T14:02:55+00:00,frissons-radio,ok,https://frissonsradio.ice.infomaniak.ch/frissonsradio-128.mp3,
+2026-12-02T14:02:55+00:00,radio-planete,no-stream,,
+2026-12-02T14:02:55+00:00,capp-fm,no-stream,,
+2026-12-02T14:02:55+00:00,ado-fm,no-stream,,
+2026-12-02T14:02:55+00:00,radio-immaculee-conception,down,,HTTP 401
+2026-12-02T14:02:55+00:00,radio-maranatha,no-stream,,
+2026-12-02T14:02:55+00:00,radio-tokpa,down,,HTTP 404
+2026-12-02T14:02:55+00:00,radio-benin-alafia,no-stream,,
+2026-12-02T14:02:55+00:00,golfe-fm,no-stream,,
+2026-12-02T14:02:55+00:00,bip-radio,no-stream,,
