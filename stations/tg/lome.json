@@ -182,17 +182,18 @@
       "language": "fr",
       "format": "public, news, talk",
       "homepage": "http://www.radiolome.tg/",
-      "stream": "",
+      "stream": "https://stream.zeno.fm/umeg0b00hyduv",
       "backup_streams": [],
       "permission": "not-asked",
       "sources": [
         "https://streema.com/radios/Radio_Lome",
         "https://onlineradiobox.com/tg/lom/",
         "https://tuningaradio.com/en/stations/togo/lome/radio-lome-fm-99-5/",
-        "http://www.radiolome.tg/"
+        "http://www.radiolome.tg/",
+        "https://www.radio-browser.info/history/6944bdb9-d220-4ea3-9a73-d4ff5231e61e"
       ],
-      "verified": "unverified",
-      "note": "No direct stream address found on 15 Nov 2026. The public station's own site only links a Zeno player page (https://www.zeno.fm/player/radiolome). Frequency from three directories (streema, onlineradiobox, tuningaradio); the station's site does not state it, and another page (bamwor.com) gives 97.5 MHz."
+      "verified": "checked",
+      "note": "No direct stream address found on 15 Nov 2026. The public station's own site only links a Zeno player page (https://www.zeno.fm/player/radiolome). Frequency from three directories (streema, onlineradiobox, tuningaradio); the station's site does not state it, and another page (bamwor.com) gives 97.5 MHz. Address taken from Radio Browser by the weekly refresh on 2026-12-07 and checked live over HTTPS; nobody has listened to it. The station had no address before."
     },
     {
       "id": "radio-carre-jeunes",
