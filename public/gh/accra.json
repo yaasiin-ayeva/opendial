@@ -1,7 +1,7 @@
 {
   "country": "GH",
   "city": "Accra",
-  "checked_at": "2026-12-11T01:48:59+00:00",
+  "checked_at": "2026-12-11T17:40:55+00:00",
   "stations": [
     {
       "id": "radio-gold",
@@ -209,7 +209,7 @@
           "url": "https://mmg.streamguys1.com/AdomFM-mp3",
           "hls": false,
           "cors": true,
-          "content_type": "audio/mpeg",
+          "content_type": "audio/aac",
           "bitrate_kbps": 128
         }
       ]
