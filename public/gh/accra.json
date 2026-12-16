@@ -1,25 +1,8 @@
 {
   "country": "GH",
   "city": "Accra",
-  "checked_at": "2026-12-16T07:53:01+00:00",
+  "checked_at": "2026-12-16T18:40:00+00:00",
   "stations": [
-    {
-      "id": "radio-gold",
-      "name": "Radio Gold",
-      "frequency_mhz": 90.5,
-      "language": "en",
-      "format": "talk",
-      "permission": "not-asked",
-      "streams": [
-        {
-          "url": "https://radiogold-atunwadigital.streamguys1.com/radiogold",
-          "hls": false,
-          "cors": true,
-          "content_type": "audio/mpeg",
-          "bitrate_kbps": 48
-        }
-      ]
-    },
     {
       "id": "class-fm",
       "name": "Class FM",
