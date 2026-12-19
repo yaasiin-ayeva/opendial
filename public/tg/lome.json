@@ -1,7 +1,7 @@
 {
   "country": "TG",
   "city": "Lomé",
-  "checked_at": "2026-12-18T23:01:34+00:00",
+  "checked_at": "2026-12-19T02:27:42+00:00",
   "stations": [
     {
       "id": "sport-fm",
@@ -34,6 +34,40 @@
           "cors": true,
           "content_type": "audio/mpeg",
           "bitrate_kbps": 96
+        }
+      ]
+    },
+    {
+      "id": "light-radio",
+      "name": "Light Radio",
+      "frequency_mhz": 93.9,
+      "language": "fr",
+      "format": "christian, gospel",
+      "permission": "not-asked",
+      "streams": [
+        {
+          "url": "https://a9.asurahosting.com/listen/light_radio_93.9fm/radio.mp3",
+          "hls": false,
+          "cors": true,
+          "content_type": "audio/mpeg",
+          "bitrate_kbps": 192
+        }
+      ]
+    },
+    {
+      "id": "nana-fm",
+      "name": "Nana FM",
+      "frequency_mhz": 95.5,
+      "language": "fr",
+      "format": "talk, news, music",
+      "permission": "not-asked",
+      "streams": [
+        {
+          "url": "https://srv1269271.hstgr.cloud/;?type=http&nocache=16",
+          "hls": false,
+          "cors": true,
+          "content_type": "audio/mpeg",
+          "bitrate_kbps": 64
         }
       ]
     }
