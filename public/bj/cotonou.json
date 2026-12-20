@@ -1,7 +1,7 @@
 {
   "country": "BJ",
   "city": "Cotonou",
-  "checked_at": "2026-12-20T11:40:41+00:00",
+  "checked_at": "2026-12-20T16:52:28+00:00",
   "stations": [
     {
       "id": "radio-sogema",
@@ -75,23 +75,6 @@
           "cors": true,
           "content_type": "audio/mpeg",
           "bitrate_kbps": 128
-        }
-      ]
-    },
-    {
-      "id": "radio-immaculee-conception",
-      "name": "Radio Immaculée Conception",
-      "frequency_mhz": 101.0,
-      "language": "fr",
-      "format": "catholic, religious",
-      "permission": "not-asked",
-      "streams": [
-        {
-          "url": "https://s1.reliastream.com/proxy/fratel12?mp=/stream",
-          "hls": false,
-          "cors": true,
-          "content_type": "audio/mpeg",
-          "bitrate_kbps": 32
         }
       ]
     }
