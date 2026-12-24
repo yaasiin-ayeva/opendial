@@ -1,7 +1,7 @@
 {
   "country": "GH",
   "city": "Accra",
-  "checked_at": "2026-12-24T17:02:34+00:00",
+  "checked_at": "2026-12-24T22:06:42+00:00",
   "stations": [
     {
       "id": "radio-gold",
@@ -34,23 +34,6 @@
           "cors": true,
           "content_type": "audio/mpeg",
           "bitrate_kbps": 128
-        }
-      ]
-    },
-    {
-      "id": "3fm",
-      "name": "3FM",
-      "frequency_mhz": 92.7,
-      "language": "en",
-      "format": "news, talk, music",
-      "permission": "not-asked",
-      "streams": [
-        {
-          "url": "https://3fm-atunwadigital.streamguys1.com/3fm",
-          "hls": false,
-          "cors": true,
-          "content_type": "audio/aacp",
-          "bitrate_kbps": 96
         }
       ]
     },
@@ -88,6 +71,23 @@
         },
         {
           "url": "https://citi973fm.radioca.st/;",
+          "hls": false,
+          "cors": true,
+          "content_type": "audio/mpeg",
+          "bitrate_kbps": 128
+        }
+      ]
+    },
+    {
+      "id": "joy-fm",
+      "name": "Joy FM",
+      "frequency_mhz": 99.7,
+      "language": "en",
+      "format": "news, talk, music",
+      "permission": "not-asked",
+      "streams": [
+        {
+          "url": "https://mmg.streamguys1.com/JoyFM-mp3",
           "hls": false,
           "cors": true,
           "content_type": "audio/mpeg",
