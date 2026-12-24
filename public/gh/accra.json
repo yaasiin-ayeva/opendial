@@ -1,7 +1,7 @@
 {
   "country": "GH",
   "city": "Accra",
-  "checked_at": "2026-12-24T09:52:16+00:00",
+  "checked_at": "2026-12-24T17:02:34+00:00",
   "stations": [
     {
       "id": "radio-gold",
@@ -88,23 +88,6 @@
         },
         {
           "url": "https://citi973fm.radioca.st/;",
-          "hls": false,
-          "cors": true,
-          "content_type": "audio/mpeg",
-          "bitrate_kbps": 128
-        }
-      ]
-    },
-    {
-      "id": "joy-fm",
-      "name": "Joy FM",
-      "frequency_mhz": 99.7,
-      "language": "en",
-      "format": "news, talk, music",
-      "permission": "not-asked",
-      "streams": [
-        {
-          "url": "https://mmg.streamguys1.com/JoyFM-mp3",
           "hls": false,
           "cors": true,
           "content_type": "audio/mpeg",
