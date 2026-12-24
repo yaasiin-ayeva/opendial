@@ -1,7 +1,7 @@
 {
   "country": "GH",
   "city": "Accra",
-  "checked_at": "2026-12-24T02:51:47+00:00",
+  "checked_at": "2026-12-24T09:52:16+00:00",
   "stations": [
     {
       "id": "radio-gold",
@@ -68,23 +68,6 @@
           "cors": true,
           "content_type": "audio/mpeg",
           "bitrate_kbps": 128
-        }
-      ]
-    },
-    {
-      "id": "onua-fm",
-      "name": "Onua FM",
-      "frequency_mhz": 95.1,
-      "language": "tw",
-      "format": "talk, music",
-      "permission": "not-asked",
-      "streams": [
-        {
-          "url": "https://onuafm-atunwadigital.streamguys1.com/onuafm",
-          "hls": false,
-          "cors": true,
-          "content_type": "audio/aacp",
-          "bitrate_kbps": 96
         }
       ]
     },
